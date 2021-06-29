@@ -1,0 +1,15 @@
+Welcome to the IMU wiki!
+
+
+TODO
+review references to get API for IMU LSM9DS1
+review calibrations from Adafruit apply then to the Sketch
+add filters to the IMU signals
+advance filters, see Adafruit_AHRS. 
+`https://github.com/adafruit/Adafruit_AHRS`
+
+Kalman filter from Arduino library
+
+**Kalma filter** from TKJElectronics
+`https://github.com/TKJElectronics/KalmanFilter`
+`http://blog.tkjelectronics.dk/2012/09/a-practical-approach-to-kalman-filter-and-how-to-implement-it/`
