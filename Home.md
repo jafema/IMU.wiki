@@ -17,3 +17,6 @@ Kalman filter from Arduino library
 Review Adafruit SensorLab
 `https://github.com/adafruit/Adafruit_SensorLab`
 `https://github.com/adafruit/Adafruit_SensorLab/blob/master/examples/calibration/imucal/imucal.ino`
+
+Also have a look at
+`https://github.com/arduino-libraries/Arduino_LSM9DS1/blob/master/src/LSM9DS1.cpp`
