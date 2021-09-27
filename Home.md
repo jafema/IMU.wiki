@@ -25,3 +25,6 @@ Also have a look at
 
 `https://github.com/kriswiner/LSM9DS1/blob/master/LSM9DS1_MS5611_BasicAHRS_t3.ino`
 [https://github.com/kriswiner/LSM9DS1/blob/master/LSM9DS1_MS5611_BasicAHRS_t3.ino](https://github.com/kriswiner/LSM9DS1/blob/master/LSM9DS1_MS5611_BasicAHRS_t3.ino)
+
+
+https://learn.sparkfun.com/tutorials/lsm9ds1-breakout-hookup-guide/all#using-the-arduino-library
