@@ -13,3 +13,6 @@ Kalman filter from Arduino library
 **Kalma filter** from TKJElectronics
 `https://github.com/TKJElectronics/KalmanFilter`
 `http://blog.tkjelectronics.dk/2012/09/a-practical-approach-to-kalman-filter-and-how-to-implement-it/`
+
+Review
+`https://github.com/adafruit/Adafruit_SensorLab`
