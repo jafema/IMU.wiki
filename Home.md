@@ -28,3 +28,15 @@ Also have a look at
 
 
 https://learn.sparkfun.com/tutorials/lsm9ds1-breakout-hookup-guide/all#using-the-arduino-library
+
+https://github.com/sparkfun/SparkFun_LSM9DS1_Arduino_Library/blob/master/examples/LSM9DS1_Basic_I2C/LSM9DS1_Basic_I2C.ino
+https://github.com/sparkfun/SparkFun_LSM9DS1_Arduino_Library/blob/master/src/SparkFunLSM9DS1.cpp
+https://github.com/sparkfun/SparkFun_LSM9DS1_Arduino_Library/blob/master/src/SparkFunLSM9DS1.h
+
+
+
+https://roboticsclubiitk.github.io/2017/12/21/Beginners-Guide-to-IMU.html
+
+http://www.starlino.com/dcm_tutorial.html
+
+https://theccontinuum.com/2012/09/24/arduino-imu-pitch-roll-from-accelerometer/
