@@ -21,3 +21,6 @@ Review Adafruit SensorLab
 Also have a look at
 `https://github.com/arduino-libraries/Arduino_LSM9DS1/blob/master/src/LSM9DS1.cpp`
 `https://github.com/arduino-libraries/Arduino_LSM9DS1`
+
+
+`https://github.com/kriswiner/LSM9DS1/blob/master/LSM9DS1_MS5611_BasicAHRS_t3.ino`
