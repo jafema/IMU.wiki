@@ -14,5 +14,6 @@ Kalman filter from Arduino library
 `https://github.com/TKJElectronics/KalmanFilter`
 `http://blog.tkjelectronics.dk/2012/09/a-practical-approach-to-kalman-filter-and-how-to-implement-it/`
 
-Review
+Review Adafruit SensorLab
 `https://github.com/adafruit/Adafruit_SensorLab`
+`https://github.com/adafruit/Adafruit_SensorLab/blob/master/examples/calibration/imucal/imucal.ino`
